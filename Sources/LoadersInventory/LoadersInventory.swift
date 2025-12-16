@@ -8,6 +8,8 @@ public struct LinearLoader: View {
     
     @State var show = false
     
+    public init() { }
+    
     public var body: some View {
         if show {
             ProgressView()
