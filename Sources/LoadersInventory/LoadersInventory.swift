@@ -6,7 +6,7 @@ import SwiftUI
 
 public struct LinearLoader: View {
     
-    @State var show = false
+    @State public var show = false
     
     public init() { }
     
